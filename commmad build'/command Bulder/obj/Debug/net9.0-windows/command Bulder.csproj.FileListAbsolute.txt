@@ -1,0 +1,62 @@
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\command Bulder.exe
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\command Bulder.deps.json
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\command Bulder.runtimeconfig.json
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\command Bulder.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\command Bulder.pdb
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\obj\Debug\net9.0-windows\command_Bulder.Form1.resources
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\obj\Debug\net9.0-windows\command Bulder.csproj.GenerateResource.cache
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\obj\Debug\net9.0-windows\command Bulder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\obj\Debug\net9.0-windows\command Bulder.AssemblyInfoInputs.cache
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\obj\Debug\net9.0-windows\command Bulder.AssemblyInfo.cs
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\obj\Debug\net9.0-windows\command Bulder.csproj.CoreCompileInputs.cache
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\obj\Debug\net9.0-windows\command Bulder.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\obj\Debug\net9.0-windows\refint\command Bulder.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\obj\Debug\net9.0-windows\command Bulder.pdb
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\obj\Debug\net9.0-windows\command Bulder.genruntimeconfig.cache
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\obj\Debug\net9.0-windows\ref\command Bulder.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\Microsoft.Bcl.TimeProvider.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\System.Formats.Asn1.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\System.IO.Pipelines.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\System.Security.Cryptography.ProtectedData.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\System.Text.Encodings.Web.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\System.Text.Json.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\System.Threading.Channels.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\System.Threading.RateLimiting.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\cs\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\de\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\es\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\fr\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\it\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\ja\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\ko\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\pl\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\pt-BR\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\ru\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\tr\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\zh-Hans\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\zh-Hant\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\runtimes\win\lib\net9.0\System.Diagnostics.EventLog.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\runtimes\win\lib\net9.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\bin\Debug\net9.0-windows\runtimes\win\lib\net9.0\System.Text.Encodings.Web.dll
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\obj\Debug\net9.0-windows\command Bulder.csproj.AssemblyReference.cache
+C:\Users\yusra\Documents\command Bulder\command Bulder\command Bulder\obj\Debug\net9.0-windows\command .8A5EF4D9.Up2Date

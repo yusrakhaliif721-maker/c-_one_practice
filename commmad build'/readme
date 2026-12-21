@@ -1,0 +1,33 @@
+# SQL Command Builder Object
+
+## Introduction
+SQL Command Builder is a class in C# used to automatically generate SQL commands for a DataAdapter.
+
+## How It Works
+The SqlCommandBuilder works with SqlDataAdapter to generate INSERT, UPDATE, and DELETE commands automatically.
+
+## Main Functions
+- Insert new records.
+- Update existing records.
+- Delete existing records.
+
+## Example
+
+```csharp
+SqlDataAdapter adapter = new SqlDataAdapter(
+    "SELECT * FROM Student", conn);
+
+SqlCommandBuilder builder = new SqlCommandBuilder(adapter);
+```
+
+## Project Technologies
+- C#
+- Visual Studio
+- SQL Server
+- Windows Forms
+
+## Screenshots
+Add screenshots of the database, application, and results here.
+
+## Conclusion
+SqlCommandBuilder reduces the amount of manual SQL code and simplifies database operations.
